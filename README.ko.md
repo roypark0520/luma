@@ -4,9 +4,13 @@
 
 **⌥ Space**로 앱을 열고 파일을 찾거나 복사했던 내용을 다시 꺼내세요. Luma는 메뉴바에서 실행되며 Dock에 아이콘이 생기지 않습니다.
 
-**[Apple Silicon용 Luma 1.7.5 다운로드](https://github.com/roypark0520/luma/releases/download/v1.7.5/Luma-1.7.5-macOS-arm64.zip)** · [SHA-256 확인값](https://github.com/roypark0520/luma/releases/download/v1.7.5/SHA256SUMS.txt)
+**[Apple Silicon용 Luma 1.7.6 다운로드](https://github.com/roypark0520/luma/releases/download/v1.7.6/Luma-1.7.6-macOS-arm64.zip)** · [SHA-256 확인값](https://github.com/roypark0520/luma/releases/download/v1.7.6/SHA256SUMS.txt)
 
 macOS 14 이상 · Apple Silicon(M 시리즈) · English, 한국어, 日本語, 简体中文
+
+## 1.7.6 변경 사항
+
+한글 초성 검색을 켜면 `ㅇㅅㅍㄱ`로 ‘인사평가’를 찾을 수 있습니다. 색인된 파일명에서 연속된 초성 두 글자 이상과 일반 검색어를 함께 쓸 수 있습니다. 파일 변경 알림을 받으면 해당 목록을 새로 고칩니다. 다른 앱으로 전환했을 때 이전 입력기를 강제로 복원하지 않으며 오래된 클립보드 저장본이 최신 기록을 덮어쓰지 않도록 보호합니다.
 
 <img src="launcher.png" width="660" alt="한국어로 표시된 Luma 앱 실행 화면">
 
@@ -17,7 +21,7 @@ macOS 14 이상 · Apple Silicon(M 시리즈) · English, 한국어, 日本語, 
 3. **⌥ Space**를 누르고 이름을 입력하세요. **↑ ↓**로 선택한 뒤 **Return**으로 실행합니다. **Esc**로 창을 닫습니다.
 4. 처음에는 영어로 표시됩니다. 검색창에서 **⌘ ,**를 누르고 **General → Language → 한국어**를 선택하세요. 같은 화면에서 단축키, 로그인 시 실행, 메뉴바 아이콘, 영어 입력 전환을 설정할 수 있습니다.
 
-이번 빌드는 임시 서명으로 배포하며 Developer ID 서명과 Apple 공증을 받지 않았습니다. macOS가 첫 실행을 차단할 수 있습니다. 다운로드 출처를 신뢰할 때만 진행하세요. 다운로드 폴더에서 `shasum -a 256 Luma-1.7.5-macOS-arm64.zip`을 실행하면 위의 확인값과 비교할 수 있습니다. [Apple의 앱 실행 안내](https://support.apple.com/ko-kr/102445)도 참고하세요.
+이번 빌드는 임시 서명으로 배포하며 Developer ID 서명과 Apple 공증을 받지 않았습니다. macOS가 첫 실행을 차단할 수 있습니다. 다운로드 출처를 신뢰할 때만 진행하세요. 다운로드 폴더에서 `shasum -a 256 Luma-1.7.6-macOS-arm64.zip`을 실행하면 위의 확인값과 비교할 수 있습니다. [Apple의 앱 실행 안내](https://support.apple.com/ko-kr/102445)도 참고하세요.
 
 ## 사용 예시
 
@@ -35,6 +39,8 @@ macOS 14 이상 · Apple Silicon(M 시리즈) · English, 한국어, 日本語, 
 <img src="calculator.png" width="600" alt="계산 결과를 복사할 수 있는 Luma 검색창">
 
 ## 검색 범위와 권한
+
+macOS 27.3에서는 [시스템 및 앱 보호 기능 오버라이드](https://support.apple.com/ko-kr/149699)에서 필요한 앱만 허용할 수 있습니다. 접근 범위에 따라 자동 붙여넣기와 창 이동이 제한될 수 있습니다.
 
 - Spotlight 결과와 홈 폴더, 연결된 클라우드 폴더, 외장 드라이브에서 읽은 이름 목록을 함께 검색합니다. 검색할 위치에만 접근을 허용하세요. **설정 → 파일 검색**에서 진행 상태와 제외 폴더를 확인하거나 다시 검색할 수 있습니다. 숨김 경로, 앱 내부, 대부분의 Library 경로는 제외합니다. 권한이나 동기화 문제로 일부 항목이 빠질 수 있습니다. 파일 결과는 최대 50개까지 표시합니다.
 - 클립보드 기록은 **기본으로 꺼져 있습니다**. 켜면 이 Mac에 암호화해 저장하며 기본 보관 기간은 무제한입니다. 필요하면 기간을 정하고 민감한 내용을 복사할 때는 일시 정지하세요. 기록 기능을 끄면 고정 항목과 저장 기록이 함께 삭제됩니다. 스니펫은 별도 파일에 평문으로 저장합니다.
