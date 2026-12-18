@@ -4,6 +4,10 @@
 
 Press **⌥ Space** to launch apps, find files, run shortcuts or reuse something you copied. Luma lives in the menu bar and keeps the Dock clear.
 
+**Watch Luma in action · 1:30**
+
+https://github.com/user-attachments/assets/ec120341-8120-4297-b810-7706e9e7d127
+
 **[Download Luma 1.7.6 for Apple silicon](https://github.com/roypark0520/luma/releases/download/v1.7.6/Luma-1.7.6-macOS-arm64.zip)** · [SHA-256](https://github.com/roypark0520/luma/releases/download/v1.7.6/SHA256SUMS.txt)
 
 macOS 14 or later · Apple silicon (M-series) · English, 한국어, 日本語, 简体中文

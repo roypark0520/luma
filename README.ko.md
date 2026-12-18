@@ -4,6 +4,10 @@
 
 **⌥ Space**로 앱을 열고 파일을 찾거나 복사했던 내용을 다시 꺼내세요. Luma는 메뉴바에서 실행되며 Dock에 아이콘이 생기지 않습니다.
 
+**Luma 소개 영상 · 1분 30초**
+
+https://github.com/user-attachments/assets/c564e041-059b-4329-980d-edf9d637c0f9
+
 **[Apple Silicon용 Luma 1.7.6 다운로드](https://github.com/roypark0520/luma/releases/download/v1.7.6/Luma-1.7.6-macOS-arm64.zip)** · [SHA-256 확인값](https://github.com/roypark0520/luma/releases/download/v1.7.6/SHA256SUMS.txt)
 
 macOS 14 이상 · Apple Silicon(M 시리즈) · English, 한국어, 日本語, 简体中文
