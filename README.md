@@ -2,19 +2,38 @@
 
 [한국어](README.ko.md) · **English** · [Releases](https://github.com/roypark0520/luma/releases)
 
-Press **⌥ Space** to launch apps, find files, run shortcuts or reuse something you copied. Luma lives in the menu bar and keeps the Dock clear.
+Press **⌥ Space** to launch apps, find files, run system commands or reuse something you copied. Luma lives in the menu bar and keeps the Dock clear.
 
 **Watch Luma in action · 1:30**
 
 https://github.com/user-attachments/assets/ec120341-8120-4297-b810-7706e9e7d127
 
-**[Download Luma 1.7.6 for Apple silicon](https://github.com/roypark0520/luma/releases/download/v1.7.6/Luma-1.7.6-macOS-arm64.zip)** · [SHA-256](https://github.com/roypark0520/luma/releases/download/v1.7.6/SHA256SUMS.txt)
+**[Download Luma 1.8.0 for Apple silicon](https://github.com/roypark0520/luma/releases/download/v1.8.0/Luma-1.8.0-macOS-arm64.zip)** · [SHA-256](https://github.com/roypark0520/luma/releases/download/v1.8.0/SHA256SUMS.txt)
 
 macOS 14 or later · Apple silicon (M-series) · English, 한국어, 日本語, 简体中文
 
-## New in 1.7.6
+## New in 1.8.0 · 18 system commands
 
-With Korean initial search enabled, try `ㅇㅅㅍㄱ` for 인사평가. Combine two or more consecutive initials with ordinary words in indexed filenames. Luma refreshes affected folders after file change notifications, respects input changes when focus moves to another app and protects newer clipboard history against stale writes.
+Press **⌥ Space**, type `sys` and press **Return** to open System Settings. You can also type a full command name such as `Lock Screen`. Type **`!`** or press **⌘7** to browse all commands.
+
+> [!WARNING]
+> Pressing **Return** on a command or clicking its result runs it without a second prompt from Luma. `em` empties the Trash permanently. Save your work before restarting, shutting down or logging out.
+
+| Keyword | Action | Keyword | Action |
+| --- | --- | --- | --- |
+| `sys` | Open System Settings | `ss` | Open Screenshot |
+| `dm` | Toggle Dark Mode | `mt` | Toggle mute |
+| `lk` | Lock the screen | `ds` | Put the display to sleep |
+| `sl` | Put your Mac to sleep | `lo` | Log out |
+| `rs` | Restart your Mac | `sd` | Shut down your Mac |
+| `wf` | Turn Wi-Fi on or off | `bt` | Open Bluetooth settings |
+| `ip` | Copy the local IPv4 address | `cl` | Clear the current clipboard, keeping history |
+| `rh` | Toggle hidden files in Finder | `ej` | Eject all ejectable local disks |
+| `fq` | Open the Force Quit window | `em` | Empty Trash |
+
+- In **Settings → System Commands**, change keywords or disable individual commands. Click the star or press **⌘D** on a result to pin it to the top of the list.
+- Existing app aliases, web searches, quicklinks and workflows take priority. If you already use `em`, type `!em` to find Empty Trash.
+- Use the terminal icon in the workflow editor to add commands. The six commands `em`, `cl`, `fq`, `rs`, `sd` and `lo` can only run individually. Some commands require macOS Automation or Accessibility access.
 
 <img src="quicklinks.png" width="660" alt="Luma showing the Quicklinks menu with keyboard shortcuts">
 
@@ -24,7 +43,7 @@ With Korean initial search enabled, try `ㅇㅅㅍㄱ` for 인사평가. Combine
 2. Quit any running copy of Luma. Unzip the download, move **Luma.app** to **Applications** and open it.
 3. Press **⌥ Space**, type a name and use **↑ ↓** and **Return**. Press **Esc** to close. Use **⌘ ,** to open Settings and change the shortcut, language, login behavior or menu bar icon.
 
-This build is ad hoc signed. It has no Developer ID signature or Apple notarization. macOS may block the first launch. Only proceed if you trust this download. You can check the ZIP against the linked checksum with `shasum -a 256 Luma-1.7.6-macOS-arm64.zip` in the download folder. See [Apple’s guidance on opening apps](https://support.apple.com/en-us/102445).
+This build is ad hoc signed. It has no Developer ID signature or Apple notarization. macOS may block the first launch. Only proceed if you trust this download. You can check the ZIP against the linked checksum with `shasum -a 256 Luma-1.8.0-macOS-arm64.zip` in the download folder. See [Apple’s guidance on opening apps](https://support.apple.com/en-us/102445).
 
 ## Try it
 
@@ -37,11 +56,14 @@ This build is ad hoc signed. It has no Developer ID signature or Apple notarizat
 | **⌃⌥V** | Open clipboard history once enabled in Settings. |
 | **⌘2** · **⌘3** · **⌘4** | Choose a snippet, quicklink or workflow. |
 | **⌘5** · **⌘6** | Arrange windows or browse files. |
+| `!` · **⌘7** | Browse system commands. |
 | **⌘K** | Show actions for the selected result. |
 
 <img src="calculator.png" width="600" alt="Luma displaying a calculation and the Copy result action">
 
 ## Search, permissions and privacy
+
+With Korean initial search enabled, try `ㅇㅅㅍㄱ` for 인사평가. Combine two or more consecutive initials with ordinary words in indexed filenames.
 
 On macOS 27.3, review [System & App Protection Override](https://support.apple.com/en-us/149699). Choosing specific apps can limit window management and automatic paste to those apps.
 
