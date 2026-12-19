@@ -4,9 +4,10 @@
 
 **⌥ Space**로 앱을 열고 파일을 찾거나 시스템 명령을 실행하세요. 복사했던 내용도 다시 꺼낼 수 있습니다. Luma는 메뉴바에서 실행되며 Dock에 아이콘이 생기지 않습니다.
 
-**Luma 소개 영상 · 1분 30초**
+**Luma 1.8.0 소개 영상 · 1분 30초**  
+시스템 명령은 1분 16초부터 볼 수 있습니다.
 
-https://github.com/user-attachments/assets/c564e041-059b-4329-980d-edf9d637c0f9
+https://github.com/user-attachments/assets/ff1e9aec-e237-4b53-8420-c60dcb8ae90d
 
 **[Apple Silicon용 Luma 1.8.0 다운로드](https://github.com/roypark0520/luma/releases/download/v1.8.0/Luma-1.8.0-macOS-arm64.zip)** · [SHA-256 확인값](https://github.com/roypark0520/luma/releases/download/v1.8.0/SHA256SUMS.txt)
 

@@ -4,9 +4,10 @@
 
 Press **⌥ Space** to launch apps, find files, run system commands or reuse something you copied. Luma lives in the menu bar and keeps the Dock clear.
 
-**Watch Luma in action · 1:30**
+**Watch Luma 1.8.0 in action · 1:30**  
+System commands start at 1:16.
 
-https://github.com/user-attachments/assets/ec120341-8120-4297-b810-7706e9e7d127
+https://github.com/user-attachments/assets/aa022d12-e00b-4f55-b27d-fdceb6295ec1
 
 **[Download Luma 1.8.0 for Apple silicon](https://github.com/roypark0520/luma/releases/download/v1.8.0/Luma-1.8.0-macOS-arm64.zip)** · [SHA-256](https://github.com/roypark0520/luma/releases/download/v1.8.0/SHA256SUMS.txt)
 
