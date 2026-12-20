@@ -1,6 +1,10 @@
 # Luma for Mac
 
-[한국어](README.ko.md) · **English** · [Releases](https://github.com/roypark0520/luma/releases)
+[한국어](README.ko.md) · **English**
+
+**Luma is no longer distributed on GitHub.** This guide is for people who already have the GitHub edition.
+
+[Mac App Store support](mac-app-store/Support.md) · [Privacy policy](mac-app-store/Privacy.md)
 
 Press **⌥ Space** to launch apps, find files, run system commands or reuse something you copied. Luma lives in the menu bar and keeps the Dock clear.
 
@@ -8,8 +12,6 @@ Press **⌥ Space** to launch apps, find files, run system commands or reuse som
 System commands start at 1:16.
 
 https://github.com/user-attachments/assets/aa022d12-e00b-4f55-b27d-fdceb6295ec1
-
-**[Download Luma 1.8.1 for Apple silicon](https://github.com/roypark0520/luma/releases/download/v1.8.1/Luma-1.8.1-macOS-arm64.zip)** · [SHA-256](https://github.com/roypark0520/luma/releases/download/v1.8.1/SHA256SUMS.txt)
 
 macOS 14 or later · Apple silicon (M-series) · English, 한국어, 日本語, 简体中文
 
@@ -38,13 +40,9 @@ Press **⌥ Space**, type `sys` and press **Return** to open System Settings. Yo
 
 <img src="quicklinks.png" width="660" alt="Luma showing the Quicklinks menu with keyboard shortcuts">
 
-## Get started
+## Using the GitHub edition
 
-1. Download the **macOS-arm64.zip** asset. The automatic GitHub source archives contain this guide and screenshots only.
-2. Quit any running copy of Luma. Unzip the download, move **Luma.app** to **Applications** and open it.
-3. Press **⌥ Space**, type a name and use **↑ ↓** and **Return**. Press **Esc** to close. Use **⌘ ,** to open Settings and change the shortcut, language, login behavior or menu bar icon.
-
-Luma 1.8.1 is signed with Developer ID and notarized by Apple. The ticket is attached to the app. This release improves decimal calculations and handling of division by zero. To verify your download, run `shasum -a 256 Luma-1.8.1-macOS-arm64.zip` in the download folder and compare the result with the linked SHA-256 checksum.
+Press **⌥ Space**, type a name and use **↑ ↓** and **Return**. Press **Esc** to close. Use **⌘ ,** to open Settings and change the shortcut, language, login behavior or menu bar icon.
 
 ## Try it
 
