@@ -9,7 +9,7 @@ System commands start at 1:16.
 
 https://github.com/user-attachments/assets/aa022d12-e00b-4f55-b27d-fdceb6295ec1
 
-**[Download Luma 1.8.0 for Apple silicon](https://github.com/roypark0520/luma/releases/download/v1.8.0/Luma-1.8.0-macOS-arm64.zip)** · [SHA-256](https://github.com/roypark0520/luma/releases/download/v1.8.0/SHA256SUMS.txt)
+**[Download Luma 1.8.1 for Apple silicon](https://github.com/roypark0520/luma/releases/download/v1.8.1/Luma-1.8.1-macOS-arm64.zip)** · [SHA-256](https://github.com/roypark0520/luma/releases/download/v1.8.1/SHA256SUMS.txt)
 
 macOS 14 or later · Apple silicon (M-series) · English, 한국어, 日本語, 简体中文
 
@@ -44,7 +44,7 @@ Press **⌥ Space**, type `sys` and press **Return** to open System Settings. Yo
 2. Quit any running copy of Luma. Unzip the download, move **Luma.app** to **Applications** and open it.
 3. Press **⌥ Space**, type a name and use **↑ ↓** and **Return**. Press **Esc** to close. Use **⌘ ,** to open Settings and change the shortcut, language, login behavior or menu bar icon.
 
-This build is ad hoc signed. It has no Developer ID signature or Apple notarization. macOS may block the first launch. Only proceed if you trust this download. You can check the ZIP against the linked checksum with `shasum -a 256 Luma-1.8.0-macOS-arm64.zip` in the download folder. See [Apple’s guidance on opening apps](https://support.apple.com/en-us/102445).
+Luma 1.8.1 is signed with Developer ID and notarized by Apple. The ticket is attached to the app. This release improves decimal calculations and handling of division by zero. To verify your download, run `shasum -a 256 Luma-1.8.1-macOS-arm64.zip` in the download folder and compare the result with the linked SHA-256 checksum.
 
 ## Try it
 
