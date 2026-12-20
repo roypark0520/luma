@@ -1,10 +1,6 @@
 # Luma for Mac
 
-**한국어** · [English](README.md)
-
-**GitHub에서 Luma 앱 배포를 종료했습니다.** 아래 안내는 기존 GitHub 버전 사용자용입니다.
-
-[Mac App Store 버전 지원](mac-app-store/Support.md) · [개인정보 처리방침](mac-app-store/Privacy.md)
+**한국어** · [English](README.md) · [릴리스](https://github.com/roypark0520/luma/releases)
 
 **⌥ Space**로 앱을 열고 파일을 찾거나 시스템 명령을 실행하세요. 복사했던 내용도 다시 꺼낼 수 있습니다. Luma는 메뉴바에서 실행되며 Dock에 아이콘이 생기지 않습니다.
 
@@ -12,6 +8,8 @@
 시스템 명령은 1분 16초부터 볼 수 있습니다.
 
 https://github.com/user-attachments/assets/ff1e9aec-e237-4b53-8420-c60dcb8ae90d
+
+**[Apple Silicon용 Luma 1.8.1 다운로드](https://github.com/roypark0520/luma/releases/download/v1.8.1/Luma-1.8.1-macOS-arm64.zip)** · [SHA-256 확인값](https://github.com/roypark0520/luma/releases/download/v1.8.1/SHA256SUMS.txt)
 
 macOS 14 이상 · Apple Silicon(M 시리즈) · English, 한국어, 日本語, 简体中文
 
@@ -40,10 +38,14 @@ macOS 14 이상 · Apple Silicon(M 시리즈) · English, 한국어, 日本語, 
 
 <img src="launcher.png" width="660" alt="한국어로 표시된 Luma 앱 실행 화면">
 
-## 기존 사용자를 위한 안내
+## 설치와 첫 실행
 
-1. **⌥ Space**를 누르고 이름을 입력하세요. **↑ ↓**로 선택한 뒤 **Return**으로 실행합니다. **Esc**로 창을 닫습니다.
-2. 처음에는 영어로 표시됩니다. 검색창에서 **⌘ ,**를 누르고 **General → Language → 한국어**를 선택하세요. 같은 화면에서 단축키, 로그인 시 실행, 메뉴바 아이콘, 영어 입력 전환을 설정할 수 있습니다.
+1. 릴리스에서 **macOS-arm64.zip**으로 끝나는 파일을 받으세요. GitHub가 자동 생성한 Source code 압축 파일에는 안내서와 화면 예시만 들어 있습니다.
+2. 기존 Luma가 실행 중이면 종료하세요. 압축을 풀고 **Luma.app**을 **응용 프로그램** 폴더로 옮긴 뒤 여세요.
+3. **⌥ Space**를 누르고 이름을 입력하세요. **↑ ↓**로 선택한 뒤 **Return**으로 실행합니다. **Esc**로 창을 닫습니다.
+4. 처음에는 영어로 표시됩니다. 검색창에서 **⌘ ,**를 누르고 **General → Language → 한국어**를 선택하세요. 같은 화면에서 단축키, 로그인 시 실행, 메뉴바 아이콘, 영어 입력 전환을 설정할 수 있습니다.
+
+Luma 1.8.1은 Developer ID로 서명하고 Apple 공증 티켓을 첨부했습니다. 계산기에서 십진수 연산과 0으로 나누는 경우의 처리를 개선했습니다. 다운로드 폴더에서 `shasum -a 256 Luma-1.8.1-macOS-arm64.zip`을 실행하고 위의 SHA-256 확인값과 비교하세요.
 
 ## 사용 예시
 
