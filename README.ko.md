@@ -9,7 +9,7 @@
 
 https://github.com/user-attachments/assets/ff1e9aec-e237-4b53-8420-c60dcb8ae90d
 
-**[Apple Silicon용 Luma 1.8.0 다운로드](https://github.com/roypark0520/luma/releases/download/v1.8.0/Luma-1.8.0-macOS-arm64.zip)** · [SHA-256 확인값](https://github.com/roypark0520/luma/releases/download/v1.8.0/SHA256SUMS.txt)
+**[Apple Silicon용 Luma 1.8.1 다운로드](https://github.com/roypark0520/luma/releases/download/v1.8.1/Luma-1.8.1-macOS-arm64.zip)** · [SHA-256 확인값](https://github.com/roypark0520/luma/releases/download/v1.8.1/SHA256SUMS.txt)
 
 macOS 14 이상 · Apple Silicon(M 시리즈) · English, 한국어, 日本語, 简体中文
 
@@ -45,7 +45,7 @@ macOS 14 이상 · Apple Silicon(M 시리즈) · English, 한국어, 日本語, 
 3. **⌥ Space**를 누르고 이름을 입력하세요. **↑ ↓**로 선택한 뒤 **Return**으로 실행합니다. **Esc**로 창을 닫습니다.
 4. 처음에는 영어로 표시됩니다. 검색창에서 **⌘ ,**를 누르고 **General → Language → 한국어**를 선택하세요. 같은 화면에서 단축키, 로그인 시 실행, 메뉴바 아이콘, 영어 입력 전환을 설정할 수 있습니다.
 
-이번 빌드는 임시 서명으로 배포하며 Developer ID 서명과 Apple 공증을 받지 않았습니다. macOS가 첫 실행을 차단할 수 있습니다. 다운로드 출처를 신뢰할 때만 진행하세요. 다운로드 폴더에서 `shasum -a 256 Luma-1.8.0-macOS-arm64.zip`을 실행하면 위의 확인값과 비교할 수 있습니다. [Apple의 앱 실행 안내](https://support.apple.com/ko-kr/102445)도 참고하세요.
+Luma 1.8.1은 Developer ID로 서명하고 Apple 공증 티켓을 첨부했습니다. 계산기에서 십진수 연산과 0으로 나누는 경우의 처리를 개선했습니다. 다운로드 폴더에서 `shasum -a 256 Luma-1.8.1-macOS-arm64.zip`을 실행하고 위의 SHA-256 확인값과 비교하세요.
 
 ## 사용 예시
 
