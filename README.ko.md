@@ -2,6 +2,14 @@
 
 **한국어** · [English](README.md) · [릴리스](https://github.com/roypark0520/luma/releases)
 
+**7일 무료 체험 · 이후 US$20 일회성 구매** · [GitHub판 라이선스 구매](https://sunghun2.gumroad.com/l/hfijb)
+
+**7일 무료 체험 시작**을 누르면 모든 기능을 168시간 동안 사용할 수 있습니다. 자동 결제되지 않습니다. 체험이 끝나면 라이선스를 활성화할 때까지 런처 작동이 멈춥니다. 저장한 설정과 스니펫은 Mac에 남습니다.
+
+메뉴 막대나 설정의 **체험 및 라이선스**에서 구매하거나 복원하세요. Gumroad 영수증에 있는 라이선스 키를 입력하면 됩니다. 라이선스는 GitHub에서 받은 Luma 1.9.0 이상 전용이며 Mac App Store 구매와는 별개입니다.
+
+체험 날짜와 라이선스 키는 Mac의 로그인 키체인에 저장됩니다. 활성화 및 정기 확인 시 Luma가 Gumroad에 상품 ID와 라이선스 키를 보냅니다. 검색어, 클립보드 기록, 스니펫, 파일 이름은 Gumroad에 보내지 않습니다. 활성화하려면 인터넷 연결이 필요합니다.
+
 **⌥ Space**로 앱을 열고 파일을 찾거나 시스템 명령을 실행하세요. 복사했던 내용도 다시 꺼낼 수 있습니다. Luma는 메뉴바에서 실행되며 Dock에 아이콘이 생기지 않습니다.
 
 **Luma 1.8.0 소개 영상 · 1분 30초**  
@@ -9,11 +17,11 @@
 
 https://github.com/user-attachments/assets/ff1e9aec-e237-4b53-8420-c60dcb8ae90d
 
-**[Apple Silicon용 Luma 1.8.1 다운로드](https://github.com/roypark0520/luma/releases/download/v1.8.1/Luma-1.8.1-macOS-arm64.zip)** · [SHA-256 확인값](https://github.com/roypark0520/luma/releases/download/v1.8.1/SHA256SUMS.txt)
+**[Apple Silicon용 Luma 1.9.0 다운로드](https://github.com/roypark0520/luma/releases/download/v1.9.0/Luma-1.9.0-macOS-arm64.zip)** · [SHA-256 확인값](https://github.com/roypark0520/luma/releases/download/v1.9.0/SHA256SUMS.txt)
 
 macOS 14 이상 · Apple Silicon(M 시리즈) · English, 한국어, 日本語, 简体中文
 
-## 1.8.0의 새 기능 · 시스템 명령 18개
+## 시스템 명령 18개
 
 **⌥ Space**를 누르고 `sys`를 입력한 뒤 **Return**을 눌러 시스템 설정을 열어 보세요. 약어 대신 `화면 잠금`이나 `Lock Screen`처럼 명령 이름을 입력해도 됩니다. **`!` 또는 ⌘7**을 누르면 전체 목록이 열립니다.
 
@@ -42,10 +50,11 @@ macOS 14 이상 · Apple Silicon(M 시리즈) · English, 한국어, 日本語, 
 
 1. 릴리스에서 **macOS-arm64.zip**으로 끝나는 파일을 받으세요. GitHub가 자동 생성한 Source code 압축 파일에는 안내서와 화면 예시만 들어 있습니다.
 2. 기존 Luma가 실행 중이면 종료하세요. 압축을 풀고 **Luma.app**을 **응용 프로그램** 폴더로 옮긴 뒤 여세요.
-3. **⌥ Space**를 누르고 이름을 입력하세요. **↑ ↓**로 선택한 뒤 **Return**으로 실행합니다. **Esc**로 창을 닫습니다.
-4. 처음에는 영어로 표시됩니다. 검색창에서 **⌘ ,**를 누르고 **General → Language → 한국어**를 선택하세요. 같은 화면에서 단축키, 로그인 시 실행, 메뉴바 아이콘, 영어 입력 전환을 설정할 수 있습니다.
+3. **7일 무료 체험 시작**을 누르거나 구매한 라이선스 키를 입력하고 **활성화**를 누르세요.
+4. **⌥ Space**를 누르고 이름을 입력하세요. **↑ ↓**로 선택한 뒤 **Return**으로 실행합니다. **Esc**로 창을 닫습니다.
+5. 언어를 바꾸려면 검색창에서 **⌘ ,**를 누르고 **General → Language → 한국어**를 선택하세요. 같은 화면에서 단축키, 로그인 시 실행, 메뉴바 아이콘, 영어 입력 전환을 설정할 수 있습니다.
 
-Luma 1.8.1은 Developer ID로 서명하고 Apple 공증 티켓을 첨부했습니다. 계산기에서 십진수 연산과 0으로 나누는 경우의 처리를 개선했습니다. 다운로드 폴더에서 `shasum -a 256 Luma-1.8.1-macOS-arm64.zip`을 실행하고 위의 SHA-256 확인값과 비교하세요.
+Luma 1.9.0은 Developer ID로 서명하고 Apple 공증 티켓을 첨부했습니다. 다운로드 폴더에서 `shasum -a 256 Luma-1.9.0-macOS-arm64.zip`을 실행하고 위의 SHA-256 확인값과 비교하세요.
 
 ## 사용 예시
 
@@ -75,4 +84,4 @@ macOS 27.3에서는 [시스템 및 앱 보호 기능 오버라이드](https://su
 
 ## 문제 제보
 
-[Issues](https://github.com/roypark0520/luma/issues)에 macOS와 Luma 버전, 재현 방법, 기대한 결과를 적어 주세요. 개인 파일명이나 클립보드 내용은 예시로 바꿔 주세요.
+[Issues](https://github.com/roypark0520/luma/issues)에 macOS와 Luma 버전, 재현 방법, 기대한 결과를 적어 주세요. 개인 파일명이나 클립보드 내용은 예시로 바꿔 주세요. 라이선스 키는 공개하지 마세요.

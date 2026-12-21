@@ -2,6 +2,14 @@
 
 [한국어](README.ko.md) · **English** · [Releases](https://github.com/roypark0520/luma/releases)
 
+**7-day free trial · US$20 once** · [Buy a GitHub edition license](https://sunghun2.gumroad.com/l/hfijb)
+
+Choose **Start 7-day trial** to use every feature for 168 hours. There is no automatic charge. After the trial, the launcher stops until you activate a license. Your saved settings and snippets remain on this Mac.
+
+Use **Trial & license** in the menu bar or Settings to buy or restore access. Enter the license key from your Gumroad receipt. This license works only with Luma 1.9.0 or later from GitHub. Mac App Store purchases are separate.
+
+Trial dates and the license key are stored in your Mac login keychain. For activation and periodic checks, Luma sends the product ID and license key to Gumroad. Luma does not send search terms, clipboard history, snippets or file names to Gumroad. An internet connection is required for activation.
+
 Press **⌥ Space** to launch apps, find files, run system commands or reuse something you copied. Luma lives in the menu bar and keeps the Dock clear.
 
 **Watch Luma 1.8.0 in action · 1:30**  
@@ -9,11 +17,11 @@ System commands start at 1:16.
 
 https://github.com/user-attachments/assets/aa022d12-e00b-4f55-b27d-fdceb6295ec1
 
-**[Download Luma 1.8.1 for Apple silicon](https://github.com/roypark0520/luma/releases/download/v1.8.1/Luma-1.8.1-macOS-arm64.zip)** · [SHA-256](https://github.com/roypark0520/luma/releases/download/v1.8.1/SHA256SUMS.txt)
+**[Download Luma 1.9.0 for Apple silicon](https://github.com/roypark0520/luma/releases/download/v1.9.0/Luma-1.9.0-macOS-arm64.zip)** · [SHA-256](https://github.com/roypark0520/luma/releases/download/v1.9.0/SHA256SUMS.txt)
 
 macOS 14 or later · Apple silicon (M-series) · English, 한국어, 日本語, 简体中文
 
-## New in 1.8.0 · 18 system commands
+## 18 system commands
 
 Press **⌥ Space**, type `sys` and press **Return** to open System Settings. You can also type a full command name such as `Lock Screen`. Type **`!`** or press **⌘7** to browse all commands.
 
@@ -42,9 +50,10 @@ Press **⌥ Space**, type `sys` and press **Return** to open System Settings. Yo
 
 1. Download the **macOS-arm64.zip** asset. The automatic GitHub source archives contain this guide and screenshots only.
 2. Quit any running copy of Luma. Unzip the download, move **Luma.app** to **Applications** and open it.
-3. Press **⌥ Space**, type a name and use **↑ ↓** and **Return**. Press **Esc** to close. Use **⌘ ,** to open Settings and change the shortcut, language, login behavior or menu bar icon.
+3. Choose **Start 7-day trial** or enter your purchased license key and select **Activate**.
+4. Press **⌥ Space**, type a name and use **↑ ↓** and **Return**. Press **Esc** to close. Use **⌘ ,** to open Settings and change the shortcut, language, login behavior or menu bar icon.
 
-Luma 1.8.1 is signed with Developer ID and notarized by Apple. The ticket is attached to the app. This release improves decimal calculations and handling of division by zero. To verify your download, run `shasum -a 256 Luma-1.8.1-macOS-arm64.zip` in the download folder and compare the result with the linked SHA-256 checksum.
+Luma 1.9.0 is signed with Developer ID and notarized by Apple. The ticket is attached to the app. To verify your download, run `shasum -a 256 Luma-1.9.0-macOS-arm64.zip` in the download folder and compare the result with the linked SHA-256 checksum.
 
 ## Try it
 
@@ -74,4 +83,4 @@ On macOS 27.3, review [System & App Protection Override](https://support.apple.c
 
 ## Feedback
 
-[Report a problem](https://github.com/roypark0520/luma/issues) with your macOS version, Luma version, steps and expected result. Replace private file names and clipboard contents with examples.
+[Report a problem](https://github.com/roypark0520/luma/issues) with your macOS version, Luma version, steps and expected result. Replace private file names and clipboard contents with examples. Never post your license key.
