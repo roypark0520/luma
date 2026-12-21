@@ -2,11 +2,11 @@
 
 **한국어** · [English](README.md) · [릴리스](https://github.com/roypark0520/luma/releases)
 
-**7일 무료 체험 · 이후 US$20 일회성 구매** · [GitHub판 라이선스 구매](https://sunghun2.gumroad.com/l/hfijb)
+**7일 무료 체험 · 이후 US$20 일회성 구매** · [Luma 라이선스 구매](https://sunghun2.gumroad.com/l/hfijb)
 
 **7일 무료 체험 시작**을 누르면 모든 기능을 168시간 동안 사용할 수 있습니다. 자동 결제되지 않습니다. 체험이 끝나면 라이선스를 활성화할 때까지 런처 작동이 멈춥니다. 저장한 설정과 스니펫은 Mac에 남습니다.
 
-메뉴 막대나 설정의 **체험 및 라이선스**에서 구매하거나 복원하세요. Gumroad 영수증에 있는 라이선스 키를 입력하면 됩니다. 라이선스는 GitHub에서 받은 Luma 1.9.0 이상 전용이며 Mac App Store 구매와는 별개입니다.
+메뉴 막대나 설정의 **체험 및 라이선스**에서 구매하거나 복원하세요. Gumroad 영수증에 있는 라이선스 키를 입력하면 됩니다. 같은 키를 Luma 1.9.0 이상에서 사용할 수 있습니다.
 
 체험 날짜와 라이선스 키는 Mac의 로그인 키체인에 저장됩니다. 활성화 및 정기 확인 시 Luma가 Gumroad에 상품 ID와 라이선스 키를 보냅니다. 검색어, 클립보드 기록, 스니펫, 파일 이름은 Gumroad에 보내지 않습니다. 활성화하려면 인터넷 연결이 필요합니다.
 
@@ -17,7 +17,7 @@
 
 https://github.com/user-attachments/assets/ff1e9aec-e237-4b53-8420-c60dcb8ae90d
 
-**[Apple Silicon용 Luma 1.9.0 다운로드](https://github.com/roypark0520/luma/releases/download/v1.9.0/Luma-1.9.0-macOS-arm64.zip)** · [SHA-256 확인값](https://github.com/roypark0520/luma/releases/download/v1.9.0/SHA256SUMS.txt)
+**[Apple Silicon용 Luma 1.9.1 다운로드](https://github.com/roypark0520/luma/releases/download/v1.9.1/Luma-1.9.1-macOS-arm64.zip)** · [SHA-256 확인값](https://github.com/roypark0520/luma/releases/download/v1.9.1/SHA256SUMS.txt)
 
 macOS 14 이상 · Apple Silicon(M 시리즈) · English, 한국어, 日本語, 简体中文
 
@@ -54,7 +54,7 @@ macOS 14 이상 · Apple Silicon(M 시리즈) · English, 한국어, 日本語, 
 4. **⌥ Space**를 누르고 이름을 입력하세요. **↑ ↓**로 선택한 뒤 **Return**으로 실행합니다. **Esc**로 창을 닫습니다.
 5. 언어를 바꾸려면 검색창에서 **⌘ ,**를 누르고 **General → Language → 한국어**를 선택하세요. 같은 화면에서 단축키, 로그인 시 실행, 메뉴바 아이콘, 영어 입력 전환을 설정할 수 있습니다.
 
-Luma 1.9.0은 Developer ID로 서명하고 Apple 공증 티켓을 첨부했습니다. 다운로드 폴더에서 `shasum -a 256 Luma-1.9.0-macOS-arm64.zip`을 실행하고 위의 SHA-256 확인값과 비교하세요.
+Luma 1.9.1은 Developer ID로 서명하고 Apple 공증 티켓을 첨부했습니다. 다운로드 폴더에서 `shasum -a 256 Luma-1.9.1-macOS-arm64.zip`을 실행하고 위의 SHA-256 확인값과 비교하세요.
 
 ## 사용 예시
 
