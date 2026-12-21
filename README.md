@@ -17,7 +17,9 @@ System commands start at 1:16.
 
 https://github.com/user-attachments/assets/aa022d12-e00b-4f55-b27d-fdceb6295ec1
 
-**[Download Luma 1.9.1 for Apple silicon](https://github.com/roypark0520/luma/releases/download/v1.9.1/Luma-1.9.1-macOS-arm64.zip)** · [SHA-256](https://github.com/roypark0520/luma/releases/download/v1.9.1/SHA256SUMS.txt)
+**[Download Luma 1.9.2 for Apple silicon](https://github.com/roypark0520/luma/releases/download/v1.9.2/Luma-1.9.2-macOS-arm64.zip)** · [SHA-256](https://github.com/roypark0520/luma/releases/download/v1.9.2/SHA256SUMS.txt)
+
+**App updates** · Install this version manually once. Then go to Settings → General to check for and install signed updates. The app checks GitHub daily while running. Automatic installation is off by default.
 
 macOS 14 or later · Apple silicon (M-series) · English, 한국어, 日本語, 简体中文
 
@@ -53,7 +55,7 @@ Press **⌥ Space**, type `sys` and press **Return** to open System Settings. Yo
 3. Choose **Start 7-day trial** or enter your purchased license key and select **Activate**.
 4. Press **⌥ Space**, type a name and use **↑ ↓** and **Return**. Press **Esc** to close. Use **⌘ ,** to open Settings and change the shortcut, language, login behavior or menu bar icon.
 
-Luma 1.9.1 is signed with Developer ID and notarized by Apple. The ticket is attached to the app. To verify your download, run `shasum -a 256 Luma-1.9.1-macOS-arm64.zip` in the download folder and compare the result with the linked SHA-256 checksum.
+Luma 1.9.2 is signed with Developer ID and notarized by Apple. The ticket is attached to the app. To verify your download, run `shasum -a 256 Luma-1.9.2-macOS-arm64.zip` in the download folder and compare the result with the linked SHA-256 checksum.
 
 ## Try it
 

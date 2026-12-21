@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+<channel>
+  <title>Luma</title>
+  <link>https://github.com/roypark0520/luma/releases</link>
+  <description>Signed updates for Luma on Apple Silicon</description>
+  <sparkle:bundleIdentifier>local.luma.launcher</sparkle:bundleIdentifier>
+  <item>
+    <title>Luma 1.9.2</title>
+    <pubDate>Mon, 21 Dec 2026 22:54:10 GMT</pubDate>
+    <sparkle:version>22</sparkle:version>
+    <sparkle:shortVersionString>1.9.2</sparkle:shortVersionString>
+    <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+    <description>Check for updates in Settings. Automatic installation is optional. 설정에서 새 버전을 확인하고 자동 설치를 선택할 수 있습니다.</description>
+    <enclosure url="https://github.com/roypark0520/luma/releases/download/v1.9.2/Luma-1.9.2-macOS-arm64.zip" length="3414052" type="application/octet-stream" sparkle:edSignature="X6d+jiluzWx+h+5pUQ7jkV3F+XGmzLr6xT6CHBdf8tFy3FdhIc1Lh/cZaGJwPiW/wTrd3ecqK0S3TjkqgTr9AQ=="></enclosure>
+  </item>
+</channel>
+</rss><!-- sparkle-signatures:
+edSignature: Vj6tJcuoAM5y621PKBmENp1l2PvV99h4ACmKFpCuVwTFGoldO97ejEdLbkghscVBGZ+l5/CapBeO81SCpJNpCg==
+length: 1379
+-->

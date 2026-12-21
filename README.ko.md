@@ -17,7 +17,9 @@
 
 https://github.com/user-attachments/assets/ff1e9aec-e237-4b53-8420-c60dcb8ae90d
 
-**[Apple Silicon용 Luma 1.9.1 다운로드](https://github.com/roypark0520/luma/releases/download/v1.9.1/Luma-1.9.1-macOS-arm64.zip)** · [SHA-256 확인값](https://github.com/roypark0520/luma/releases/download/v1.9.1/SHA256SUMS.txt)
+**[Apple Silicon용 Luma 1.9.2 다운로드](https://github.com/roypark0520/luma/releases/download/v1.9.2/Luma-1.9.2-macOS-arm64.zip)** · [SHA-256 확인값](https://github.com/roypark0520/luma/releases/download/v1.9.2/SHA256SUMS.txt)
+
+**앱 업데이트** · 이번 버전은 한 번 직접 설치해 주세요. 이후 설정 → 일반에서 새 버전을 확인하고 설치할 수 있습니다. 앱 실행 중 하루 한 번 GitHub에서 자동으로 확인하며 자동 설치는 직접 켤 수 있습니다.
 
 macOS 14 이상 · Apple Silicon(M 시리즈) · English, 한국어, 日本語, 简体中文
 
@@ -54,7 +56,7 @@ macOS 14 이상 · Apple Silicon(M 시리즈) · English, 한국어, 日本語, 
 4. **⌥ Space**를 누르고 이름을 입력하세요. **↑ ↓**로 선택한 뒤 **Return**으로 실행합니다. **Esc**로 창을 닫습니다.
 5. 언어를 바꾸려면 검색창에서 **⌘ ,**를 누르고 **General → Language → 한국어**를 선택하세요. 같은 화면에서 단축키, 로그인 시 실행, 메뉴바 아이콘, 영어 입력 전환을 설정할 수 있습니다.
 
-Luma 1.9.1은 Developer ID로 서명하고 Apple 공증 티켓을 첨부했습니다. 다운로드 폴더에서 `shasum -a 256 Luma-1.9.1-macOS-arm64.zip`을 실행하고 위의 SHA-256 확인값과 비교하세요.
+Luma 1.9.2은 Developer ID로 서명하고 Apple 공증 티켓을 첨부했습니다. 다운로드 폴더에서 `shasum -a 256 Luma-1.9.2-macOS-arm64.zip`을 실행하고 위의 SHA-256 확인값과 비교하세요.
 
 ## 사용 예시
 
